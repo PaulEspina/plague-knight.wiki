@@ -1,11 +1,11 @@
-Welcome to the plague-knight wiki!
-
-Developers:
-Paul Bryan Co
-Paul Kristopher Espina
-James Ralph Balagtas
-James Lanbert Javier
-Richmond Jyron Esguerra
-
-Art by:
-Richmond Jyron Esguerra
+Welcome to the plague-knight wiki!<br>
+<br>
+Developers:<br>
+Paul Bryan Co<br>
+Paul Kristopher Espina<br>
+James Ralph Balagtas<br>
+James Lanbert Javier<br>
+Richmond Jyron Esguerra<br>
+<br>
+Art by:<br>
+Richmond Jyron Esguerra<br>
